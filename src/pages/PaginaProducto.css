@@ -1,0 +1,149 @@
+/* Mercado Orbital 4.0: página de producto y filtros. Ya viene listo: no hace falta tocarlo. */
+
+/* El Link de la tarjeta se ve igual que el botón "Ver ficha" de la Misión 39 */
+a.boton-ficha {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Página de producto */
+.pagina-producto {
+    display: grid;
+    grid-template-columns: minmax(200px, 320px) 1fr;
+    gap: 24px;
+    margin-top: 20px;
+    padding: 24px;
+    border: 1px solid #1f4d6b;
+    border-radius: 14px;
+    background: #0c1a2b;
+}
+
+.producto-imagen {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+    image-rendering: pixelated;
+    border-radius: 10px;
+    background: #091422;
+}
+
+.producto-datos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.producto-datos h2 {
+    color: #61dafb;
+}
+
+.producto-datos h3 {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #8fb3c9;
+}
+
+.producto-datos ul {
+    padding-left: 20px;
+}
+
+.producto-fabricante {
+    color: #8fb3c9;
+}
+
+.producto-datos .boton-agregar {
+    margin-top: 8px;
+    padding: 10px 18px;
+}
+
+.producto-datos .boton-agregar:disabled {
+    border-color: #5b6b78;
+    color: #5b6b78;
+    background: transparent;
+    cursor: not-allowed;
+}
+
+/* Cargando y error de la página de producto */
+.pagina-estado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 40px 24px;
+    text-align: center;
+    border: 1px solid #1f4d6b;
+    border-radius: 14px;
+    background: #0c1a2b;
+    color: #8fb3c9;
+}
+
+.titulo-prueba {
+    margin-top: 20px;
+    color: #61dafb;
+}
+
+.enlace-volver {
+    color: #ffd166;
+}
+
+/* Extra: enlaces a la pieza anterior y a la siguiente */
+.navegacion-pieza {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.navegacion-pieza a {
+    padding: 6px 12px;
+    border: 1px solid #1f4d6b;
+    border-radius: 8px;
+    color: #9fe6ff;
+    text-decoration: none;
+}
+
+.navegacion-pieza a:hover {
+    border-color: #61dafb;
+}
+
+/* Tarea: filtros por categoría (los usa PaginaCatalogo) */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.filtros button {
+    padding: 8px 16px;
+    border: 1px solid #1f4d6b;
+    border-radius: 999px;
+    background: transparent;
+    color: #8fb3c9;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filtros button:hover {
+    border-color: #61dafb;
+    color: #e6f6ff;
+}
+
+.filtros button.activo {
+    border-color: #61dafb;
+    background: #61dafb;
+    color: #06121f;
+}
+
+/* Extra de la tarea: la categoría de la pieza como enlace */
+a.etiqueta {
+    text-decoration: none;
+}
+
+a.etiqueta:hover {
+    background: #1b4f73;
+}
